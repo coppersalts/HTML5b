@@ -2239,14 +2239,14 @@ async function loadingScreen() {
 	ctxReal.scale(pixelRatio, pixelRatio);
 
 	// Background
-	ctx.fillStyle = '#999966';
-	ctx.fillRect(0, 0, cwidth, cheight);
+	ctxReal.fillStyle = '#999966';
+	ctxReal.fillRect(0, 0, cwidth, cheight);
 	// Text
-	ctx.fillStyle = '#000000';
-	ctx.textAlign = 'center';
-	ctx.textBaseline = 'middle';
-	ctx.font = '30px Helvetica';
-	ctx.fillText('Loading...', cwidth / 2, cheight / 2);
+	ctxReal.fillStyle = '#000000';
+	ctxReal.textAlign = 'center';
+	ctxReal.textBaseline = 'middle';
+	ctxReal.font = '30px Helvetica';
+	ctxReal.fillText('Loading...', cwidth / 2, cheight / 2);
 
 	let req = await fetch('data/levels.txt');
 	levelsString = await req.text();
